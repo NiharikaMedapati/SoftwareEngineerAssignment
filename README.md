@@ -1,1 +1,1 @@
-This folder contains project datasets.
+This folder contains project documentation.
